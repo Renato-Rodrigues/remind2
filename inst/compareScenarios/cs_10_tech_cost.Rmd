@@ -33,7 +33,7 @@ showLinePlots(data, "Tech|Electricity|Gas|Combined Heat and Power w/o CC|Capital
 
 ### Coal technologies
 ```{r 10_tech_cost/Coal technologies}
-showLinePlots(data, "Tech|Electricity|Coal|Pulverised Coal w/ CC|Capital Costs")
+showLinePlots(data, "Tech|Electricity|Coal|Pulverised Coal w/o CC|Capital Costs")
 showLinePlots(data, "Tech|Electricity|Coal|Gasification Combined Cycle w/o CC|Capital Costs")
 showLinePlots(data, "Tech|Electricity|Coal|Combined Heat and Power w/o CC|Capital Costs")
 showLinePlots(data, "Tech|Heat|Coal|Capital Costs")
@@ -68,7 +68,7 @@ items2 <- c(
 "Tech|Electricity|Gas|Combined Cycle w/ CC|Capital Costs",
 "Tech|Electricity|Gas|Gas Turbine|Capital Costs",
 "Tech|Electricity|Gas|Combined Heat and Power w/o CC|Capital Costs",
-"Tech|Electricity|Coal|Pulverised Coal w/ CC|Capital Costs",
+"Tech|Electricity|Coal|Pulverised Coal w/o CC|Capital Costs",
 "Tech|Electricity|Coal|Gasification Combined Cycle w/o CC|Capital Costs",
 "Tech|Electricity|Coal|Combined Heat and Power w/o CC|Capital Costs",
 "Tech|Heat|Coal|Capital Costs",
