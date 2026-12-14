@@ -1,0 +1,56 @@
+# Materials
+
+
+## Total (carbonaceous) materials production
+
+```{r 12_materials/Total carbonaceous materials production}
+showAreaAndBarPlots(data,
+                        vars = c("Carbon Management|Materials|Plastics",
+                                 "Carbon Management|Materials|Non-Plastics"),
+                        tot = "Carbon Management|Materials")
+```
+
+
+
+## Total plastics production
+```{r 12_materials/Total plastics production}
+showLinePlots(data, "Carbon Management|Materials|Plastics")
+```
+
+## Plastics production by origin
+```{r 12_materials/Plastics production by origin}
+showAreaAndBarPlots(data,
+                        vars = c("Carbon Management|Materials|Plastics|Fossil",
+                                 "Carbon Management|Materials|Plastics|Biomass",
+                                 "Carbon Management|Materials|Plastics|Synfuels"),
+                        scales = "fixed")
+```
+
+## Plastic waste by fate
+```{r 12_materials/Plastic waste by fate}
+showAreaAndBarPlots(data,
+                        vars = c("Carbon Management|Materials|Plastics|Waste|Incineration",
+                                 "Carbon Management|Materials|Plastics|Waste|Other destination"),
+                        scales = "fixed")
+```
+
+## Non-plastic waste by fate
+```{r 12_materials/Non-plastic waste by fate}
+showAreaAndBarPlots(data,
+                        vars = c("Carbon Management|Materials|Non-Plastics|Incineration",
+                                 "Carbon Management|Materials|Non-Plastics|Other destination"),
+                        scales = "fixed")
+```
+
+## Feedstock Carbon by SE carrier and fate
+
+```{r 12_materials/Feedstock carbon by SE carrier and fate}
+showAreaAndBarPlots(data,
+                    vars = c("Carbon Management|Feedstocks|Emitted|Fossil",
+                             "Carbon Management|Feedstocks|Emitted|Biomass",
+                             "Carbon Management|Feedstocks|Emitted|Synthetic",
+                             "Carbon Management|Feedstocks|Stored|Fossil",
+                             "Carbon Management|Feedstocks|Stored|Biomass",
+                             "Carbon Management|Feedstocks|Stored|Synthetic"),
+                    tot = "Carbon Management|Feedstocks")
+```
